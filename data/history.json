@@ -1,0 +1,114 @@
+[
+  {
+    "candidate": "A S",
+    "role": "AI Engineer",
+    "score": 50.2,
+    "label": "Weak",
+    "timestamp": "2026-07-07 19:07:34",
+    "cache_key": "6e4cc243f285f0d725686250"
+  },
+  {
+    "candidate": "A S",
+    "role": "Software Engineer",
+    "score": 48.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:57:27",
+    "cache_key": "f43451acd771e0c115899ba3"
+  },
+  {
+    "candidate": "A S",
+    "role": "Custom Job Description",
+    "score": 53.1,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:50:00",
+    "cache_key": "d0940e7e6105d3cc5eef9409"
+  },
+  {
+    "candidate": "A S",
+    "role": "Custom Job Description",
+    "score": 55.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:41:55",
+    "cache_key": "97d877ee70b3e6a93fa563dd"
+  },
+  {
+    "candidate": "A S",
+    "role": "Custom Job Description",
+    "score": 54.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:33:15",
+    "cache_key": "681f52f1ad23b0b682e89c51"
+  },
+  {
+    "candidate": "A S",
+    "role": "Custom Job Description",
+    "score": 54.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:26:31",
+    "cache_key": "ba94b1daee6ec5bcf0c30f4f"
+  },
+  {
+    "candidate": "A S",
+    "role": "Data Scientist",
+    "score": 59.1,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:23:20",
+    "cache_key": "7b6a014ac703acc7362cf576"
+  },
+  {
+    "candidate": "A S",
+    "role": "ML Engineer",
+    "score": 47.6,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:15:47",
+    "cache_key": "f4b7955ef094a8c9d60df501"
+  },
+  {
+    "candidate": "A S",
+    "role": "AI Engineer",
+    "score": 50.2,
+    "label": "Weak",
+    "timestamp": "2026-07-07 18:04:58",
+    "cache_key": "6e4cc243f285f0d725686250"
+  },
+  {
+    "candidate": "A S",
+    "role": "Data Analyst",
+    "score": 53.8,
+    "label": "Weak",
+    "timestamp": "2026-07-07 17:48:28",
+    "cache_key": "a5b6f1a890ea36924a943196"
+  },
+  {
+    "candidate": "A S",
+    "role": "Software Engineer",
+    "score": 48.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 17:39:38",
+    "cache_key": "f43451acd771e0c115899ba3"
+  },
+  {
+    "candidate": "A S",
+    "role": "Python Developer",
+    "score": 52.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 17:15:00",
+    "cache_key": "374e314aa473a14ef6b8f007"
+  },
+  {
+    "candidate": "A S",
+    "role": "Frontend Developer",
+    "score": 47.1,
+    "label": "Weak",
+    "timestamp": "2026-07-07 17:14:07",
+    "cache_key": "561ab1383ecf53c3e7be652f"
+  },
+  {
+    "candidate": "A S",
+    "role": "Software Engineer",
+    "score": 48.4,
+    "label": "Weak",
+    "timestamp": "2026-07-07 17:11:37",
+    "cache_key": "f43451acd771e0c115899ba3"
+  }
+]

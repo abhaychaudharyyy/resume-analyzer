@@ -1,0 +1,197 @@
+
+
+:root {
+  --bg-main: #f4f7fb;
+  --bg-card: rgba(255, 255, 255, 0.65);
+  --bg-glass-border: rgba(255, 255, 255, 0.35);
+  --text-primary: #10192b;
+  --text-muted: #5b6774;
+  --accent: #17a897;
+  --accent-gold: #c9a94c;
+  --navy: #16273f;
+  --shadow: 0 8px 32px rgba(15, 27, 45, 0.08);
+  --success: #2ecc71;
+  --warning: #f1c40f;
+  --danger: #e74c3c;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+}
+
+.stApp {
+  background: radial-gradient(circle at 20% 0%, #eaf1f8 0%, var(--bg-main) 55%) !important;
+  color: var(--text-primary);
+}
+
+
+.hero-container {
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  animation: fadeInUp 0.7s ease-out;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--navy), #1f3a5f);
+  color: var(--accent-gold);
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.hero-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--navy), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.6rem;
+  line-height: 1.15;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--bg-glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(15, 27, 45, 0.14);
+}
+
+.feature-card {
+  text-align: center;
+  padding: 1.6rem 1.2rem;
+}
+
+.feature-icon {
+  font-size: 2.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.feature-title {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.feature-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+
+.score-card {
+  text-align: center;
+  padding: 1.1rem 0.8rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--bg-glass-border);
+  box-shadow: var(--shadow);
+}
+
+.score-value {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.score-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 0.2rem;
+}
+
+
+.section-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  border-left: 4px solid var(--accent-gold);
+  padding-left: 12px;
+  margin: 1.6rem 0 1rem 0;
+}
+
+
+.badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.badge-success { background: rgba(46, 204, 113, 0.15); color: #1e8449; }
+.badge-warning { background: rgba(241, 196, 15, 0.18); color: #9a7d0a; }
+.badge-danger  { background: rgba(231, 76, 60, 0.15); color: #b03a2e; }
+
+
+.chip {
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 3px 4px 3px 0;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.chip-matched { background: rgba(46, 204, 113, 0.15); color: #1e8449; }
+.chip-missing { background: rgba(231, 76, 60, 0.12); color: #b03a2e; }
+
+
+.stButton > button {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  padding: 0.55rem 1.6rem !important;
+  border: none !important;
+  background: linear-gradient(135deg, var(--navy), var(--accent)) !important;
+  color: #ffffff !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+.stButton > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(23, 168, 151, 0.35);
+}
+
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeInUp 0.6s ease-out; }
+
+
+section[data-testid="stSidebar"] {
+  background: var(--navy) !important;
+}
+section[data-testid="stSidebar"] * {
+  color: #e8edf3 !important;
+}
+
+
+.loading-text {
+  text-align: center;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.5rem;
+}
